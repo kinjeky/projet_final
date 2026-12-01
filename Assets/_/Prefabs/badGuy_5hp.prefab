@@ -199,6 +199,7 @@ MonoBehaviour:
   dispersion: 2
   hauteurVisee: 1.2
   besoinLigneDeVue: 1
+  etatDeTir: Shoot
 --- !u!1001 &1010890628084359425
 PrefabInstance:
   m_ObjectHideFlags: 0

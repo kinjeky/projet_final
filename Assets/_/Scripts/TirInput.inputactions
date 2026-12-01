@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "TirInput",
+    "maps": [
+        {
+            "name": "joueur",
+            "id": "fa3a8e06-ed22-430e-ad1f-3025c8092401",
+            "actions": [
+                {
+                    "name": "tirer",
+                    "type": "Button",
+                    "id": "d6a74464-88f1-4249-ba7c-40f9a6bae8e9",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "0079d1a5-6fac-4725-8ad0-374d1d9bf1d9",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "tirer",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
