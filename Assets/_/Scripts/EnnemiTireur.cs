@@ -29,6 +29,15 @@ public class EnnemiTireur : MonoBehaviour
     public float dispersion = 2f;         // Imprécision en degrés (0 = tir parfait)
     public float hauteurVisee = 1.2f;     // Vise le torse du joueur, pas ses pieds
     public bool besoinLigneDeVue = true;  // Ne tire pas à travers les murs
+    [Tooltip("Nom exact de l'état de tir dans l'Animator Controller. Il ne tire que lorsque cet état joue (arme sortie).")]
+    public string etatDeTir = "Shoot";
+
+    // Vrai seulement quand l'Animator joue l'état de tir, transition terminée
+    bool ArmePrete()
+    {
+        if (animator == null || string.IsNullOrEmpty(etatDeTir)) return true;
+        return !animator.IsInTransition(0) && animator.GetCurrentAnimatorStateInfo(0).IsName(etatDeTir);
+    }
 
     enum Etat { Errance, SortieArme, Tir, RangementArme }
     Etat etat = Etat.Errance;
@@ -77,7 +86,7 @@ public class EnnemiTireur : MonoBehaviour
             case Etat.Tir:
                 RegarderJoueur();
                 minuterie -= Time.deltaTime;
-                if (minuterie <= 0f)
+                if (minuterie <= 0f && ArmePrete())
                 {
                     if (!besoinLigneDeVue || VoitJoueur()) Tirer();
                     minuterie = cadence;
