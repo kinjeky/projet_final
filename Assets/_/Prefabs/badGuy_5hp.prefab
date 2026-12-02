@@ -42,10 +42,12 @@ GameObject:
   - component: {fileID: 3781951360828912002}
   - component: {fileID: 7293554284626891657}
   - component: {fileID: 5131045867543319674}
-  - component: {fileID: 3426537948337452799}
   - component: {fileID: 8694921590376022930}
   - component: {fileID: 4637489671211718338}
   - component: {fileID: 6674075833059137273}
+  - component: {fileID: 5238368248444395367}
+  - component: {fileID: 3260547068504708092}
+  - component: {fileID: 7712786096553272895}
   m_Layer: 0
   m_Name: badGuy_5hp
   m_TagString: Untagged
@@ -85,11 +87,12 @@ MonoBehaviour:
   conditions:
   - {fileID: 5131045867543319674}
   actions:
-  - {fileID: 3426537948337452799}
   - {fileID: 8694921590376022930}
+  - {fileID: 3260547068504708092}
+  - {fileID: 7712786096553272895}
   exitActions: []
-  holdTime: 0
-  afterTrigger: 3
+  holdTime: 0.2
+  afterTrigger: 1
   debugLogging: 1
   showHintMaterial: 0
   hintTargetMode: 1
@@ -115,21 +118,6 @@ MonoBehaviour:
   intThreshold: 5
   boolThreshold: 0
   stringThreshold: 
---- !u!114 &3426537948337452799
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3707001465994732564}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 275f95c71dc6d4da5b0b56be350fa878, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
-  targetMode: 1
-  target: {fileID: 3707001465994732564}
-  operation: 2
 --- !u!114 &8694921590376022930
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -200,6 +188,87 @@ MonoBehaviour:
   hauteurVisee: 1.2
   besoinLigneDeVue: 1
   etatDeTir: Shoot
+--- !u!114 &5238368248444395367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3707001465994732564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f57e4af36d481ff44b2617e2f805cb55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash
+  materiauFlash: {fileID: 2100000, guid: 00e5fceca085c6246bf3f80e4c1729cf, type: 2}
+  duree: 0.1
+--- !u!114 &3260547068504708092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3707001465994732564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b6d88248f3a943cf8587318bc690367, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.InstantiatePrefabAction
+  targetMode: 1
+  destination: {fileID: 6520047346860327366}
+  prefab: {fileID: 1301385985019415027, guid: 3df7306478866db46966848724b347a5, type: 3}
+--- !u!114 &7712786096553272895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3707001465994732564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 873a92953f85f46ff828089ce0e82b46, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.TransformAction
+  targetMode: 1
+  target: {fileID: 0}
+  modifyPosition: 0
+  position: {x: 0, y: 0, z: 0}
+  modifyRotation: 0
+  rotation: {x: 0, y: 0, z: 0}
+  modifyScale: 1
+  scale: {x: 0, y: 0, z: 0}
+  valueMode: 0
+  valueSource: 0
+  valueReference: {fileID: 0}
+  space: 0
+  cancelPhysicsWhileMoving: 1
+  animate: 1
+  duration: 0.15
+  ease: 1
+  customCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1010890628084359425
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -316,7 +385,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4613362951003637225, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4613362951003637225, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}
       propertyPath: 'actions.Array.data[0]'
@@ -326,6 +395,10 @@ PrefabInstance:
       propertyPath: 'actions.Array.data[1]'
       value: 
       objectReference: {fileID: 7375197709617100528}
+    - target: {fileID: 4613362951003637225, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}
+      propertyPath: 'actions.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8567803501057113584}
     - target: {fileID: 4613362951003637225, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}
       propertyPath: conditions.Array.size
       value: 0
@@ -416,6 +489,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7553348629099787411, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7375197709617100528}
+    - targetCorrespondingSourceObject: {fileID: 7553348629099787411, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8567803501057113584}
   m_SourcePrefab: {fileID: 100100000, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}
 --- !u!1 &5053560462769152385 stripped
 GameObject:
@@ -434,7 +510,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 56a7226a0a40a974fa501ea8c25ba7d5, type: 2}
+  targetVariable: {fileID: 11400000, guid: ac13fef7a353f6a499e12458a58e78ff, type: 2}
   valueMode: 1
   floatValue: 0
   intValue: 1
@@ -455,6 +531,33 @@ MonoBehaviour:
   targetMode: 0
   target: {fileID: 0}
   operation: 2
+--- !u!114 &8567803501057113584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5053560462769152385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 021ce74f3be9f4ad2aeff0a1bcb9115d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.InvokeEventsAction
+  Events:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 5238368248444395367}
+        m_TargetAssemblyTypeName: HitFlash, Assembly-CSharp
+        m_MethodName: Flash
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!4 &6520047346860327366 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8397212727133328596, guid: daa09928c71d146cc9f3438b2ffdb0c3, type: 3}

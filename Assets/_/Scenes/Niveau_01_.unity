@@ -3545,11 +3545,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2216270888a4ced48b33b7b5641611e6, type: 3}
---- !u!1 &324712719 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 571488256}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &330079482 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 477146, guid: 9c0a6df65fcfba243abb2cf9260b869f, type: 3}
@@ -3805,12 +3800,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 970710ce8a2755d45b2f415e6c8d90b9, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 1118200753}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -3818,10 +3813,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1118200753}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1 &375307569 stripped
 GameObject:
@@ -4895,12 +4887,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 7b92a9d9ba3eb9049b8604c0f14a1552, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 994302521}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -4908,10 +4900,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 994302521}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!43 &479043935
 Mesh:
@@ -6023,12 +6012,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 56a7226a0a40a974fa501ea8c25ba7d5, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 2128090662}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -6036,16 +6025,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2128090662}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
---- !u!1 &576116716 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 1223546394}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &578585446
 GameObject:
   m_ObjectHideFlags: 0
@@ -7875,29 +7856,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6812e31ceb91fc04da03973c6b1054cd, type: 3}
---- !u!1 &729059473 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 1580936353}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &729059482
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 729059473}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &736706676
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8624,11 +8582,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9d79238e340446545b920b58f2cd9574, type: 3}
---- !u!1 &789638204 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 369521965}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &809725967
 GameObject:
   m_ObjectHideFlags: 0
@@ -10310,29 +10263,6 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!1 &969821761 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 1844444165}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &969821770
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 969821761}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &972166231
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10649,29 +10579,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1811763261}
   m_SourcePrefab: {fileID: 100100000, guid: 10b4213a276bd0f4d93c345fd1420858, type: 3}
---- !u!1 &994302512 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 478622726}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &994302521
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 994302512}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!4 &998441664 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
@@ -11087,24 +10994,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
   m_PrefabInstance: {fileID: 369521965}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1118200753
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 789638204}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &1120387232
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12624,12 +12513,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 48a253f4c81bec540b4c84005e4d6765, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 1537813629}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -12637,10 +12526,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1537813629}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1001 &1219761327
 PrefabInstance:
@@ -12777,12 +12663,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 31bac9daf0b9ba5499efc8028186b32e, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 1274016423}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -12790,10 +12676,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1274016423}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1 &1228259556
 GameObject:
@@ -13223,24 +13106,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
   m_PrefabInstance: {fileID: 1223546394}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1274016423
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 576116716}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &1280014121
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13811,29 +13676,6 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!1 &1336111183 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 1869009341}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1336111192
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1336111183}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &1337238889
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13912,12 +13754,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: a232f35a56e4c0946977a27d137fe642, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 1388153787}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -13925,10 +13767,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1388153787}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1001 &1354832651
 PrefabInstance:
@@ -14562,29 +14401,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 570e2548a8f74734e8a712c7c4f6ab0c, type: 3}
---- !u!1 &1388153778 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 1337238889}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1388153787
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1388153778}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &1397537676
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16324,11 +16140,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 98f508b556c380a4e89204f95af2d3da, type: 3}
---- !u!1 &1519849120 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-  m_PrefabInstance: {fileID: 1214595976}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1533665606
 GameObject:
   m_ObjectHideFlags: 0
@@ -16433,24 +16244,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
   m_PrefabInstance: {fileID: 1214595976}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1537813629
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1519849120}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &1540047878
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17079,12 +16872,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: b9115af30563bd745862c8a2a004592d, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 729059482}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -17092,10 +16885,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 729059482}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1 &1592846289 stripped
 GameObject:
@@ -19501,24 +19291,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
   m_PrefabInstance: {fileID: 6194545539306287204}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1843731698
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1843731689}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &1844444165
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19597,12 +19369,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 2b7bbfdfda79baa4cabf9644b7e94e52, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 969821770}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -19610,10 +19382,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 969821770}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1 &1856025209
 GameObject:
@@ -19822,12 +19591,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: c36d891c2e9c1784382ca212ec04ad25, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 1336111192}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -19835,10 +19604,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1336111192}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1001 &1870467106
 PrefabInstance:
@@ -22164,24 +21930,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
   m_PrefabInstance: {fileID: 571488256}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2128090662
-MonoBehaviour:
-  m_ObjectHideFlags: 2
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 324712719}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76b72530ebdb347f183b4a6e502bd4e6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.VariableAction
-  targetVariable: {fileID: 11400000, guid: 8128502639df86c499c820db2cc28985, type: 2}
-  valueMode: 1
-  floatValue: 0
-  intValue: 1
-  boolValue: 0
-  stringValue: 
 --- !u!1001 &2130947478
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23028,12 +22776,12 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: ac13fef7a353f6a499e12458a58e78ff, type: 2}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: actions.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: 'actions.Array.data[1]'
       value: 
-      objectReference: {fileID: 1843731698}
+      objectReference: {fileID: 0}
     - target: {fileID: 8870942034413295131, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -23041,10 +22789,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3707001465994732564, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1843731698}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
 --- !u!1001 &7238312115265451643
 PrefabInstance:
