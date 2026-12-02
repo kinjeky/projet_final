@@ -30,15 +30,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -12.1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 22.42
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 265.6
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3781951360828912002, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: m_LocalRotation.w
@@ -72,16 +72,55 @@ PrefabInstance:
       propertyPath: intThreshold
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 5131045867543319674, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+      propertyPath: targetVariable
+      value: 
+      objectReference: {fileID: 11400000, guid: 47f28cdffe393094ca078bd8455d0366, type: 2}
+    - target: {fileID: 6428647178427780280, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+      propertyPath: targetVariable
+      value: 
+      objectReference: {fileID: 11400000, guid: 47f28cdffe393094ca078bd8455d0366, type: 2}
+    - target: {fileID: 6674075833059137273, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+      propertyPath: rayonAggro
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6674075833059137273, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+      propertyPath: rayonErrance
+      value: 22.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 6674075833059137273, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+      propertyPath: vitesseBalle
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 7293554284626891657, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: holdTime
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7712786096553272895, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
       propertyPath: duration
-      value: 2
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8567803501057113584, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2252893659803252397}
+    - target: {fileID: 8567803501057113584, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+      propertyPath: Events.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Flash
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+--- !u!114 &2252893659803252397 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5238368248444395367, guid: fd0e5c220b3be9e4c839ffe16723c6af, type: 3}
+  m_PrefabInstance: {fileID: 6337003321231665610}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f57e4af36d481ff44b2617e2f805cb55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash

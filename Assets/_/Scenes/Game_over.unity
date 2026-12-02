@@ -1875,6 +1875,7 @@ GameObject:
   - component: {fileID: 1358499640}
   - component: {fileID: 1358499639}
   - component: {fileID: 1358499638}
+  - component: {fileID: 1358499641}
   m_Layer: 5
   m_Name: Quitter
   m_TagString: Untagged
@@ -1958,6 +1959,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1358499641}
+        m_TargetAssemblyTypeName: OkBye, Assembly-CSharp
+        m_MethodName: Quitter
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1358499639
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1996,6 +2009,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1358499636}
   m_CullTransparentMesh: 1
+--- !u!114 &1358499641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1358499636}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 995c06df0f3179c4292487ccdc16099b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OkBye
 --- !u!1 &1746155521
 GameObject:
   m_ObjectHideFlags: 0
