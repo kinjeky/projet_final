@@ -127,3 +127,9 @@ Type: Fonte
 Auteur: Matt McInerney
 Source: https://fonts.google.com/specimen/Orbitron?preview.script=Latn
 License: SIL Open Font License Official Text
+
+Nom: Simple Gems and Items Ultimate Animated Customizable Pack
+Type: modèle 3D 
+Auteur: BenjaTheMaker
+Source: https://assetstore.unity.com/packages/3d/props/simple-gems-and-items-ultimate-animated-customizable-pack-73764
+License: Standard Unity Asset Store EULA, Extension Asset
