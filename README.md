@@ -115,3 +115,15 @@ Type: modèle 3D fridge
 Auteur: Alstra Infinite
 Source: https://assetstore.unity.com/packages/3d/props/electronics/appliances-snapnset-starter-low-poly-assets-180419
 License: Standard Unity Asset Store EULA, Extension Asset
+
+Nom: エイプリルゴシック（フリーフォント）
+Type: Fonte
+Auteur: Lavsic
+Source: https://booth.pm/en/items/6764171?registration=1
+License: SIL Open Font License (SILオープンフォントライセンス)
+
+Nom: Orbitron Google Fonts
+Type: Fonte
+Auteur: Matt McInerney
+Source: https://fonts.google.com/specimen/Orbitron?preview.script=Latn
+License: SIL Open Font License Official Text
