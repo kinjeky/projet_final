@@ -771,6 +771,7 @@ GameObject:
   - component: {fileID: 7383291302616306416}
   - component: {fileID: 7176127023831846580}
   - component: {fileID: 2717886980640701238}
+  - component: {fileID: 1277751716318706662}
   m_Layer: 5
   m_Name: HUD
   m_TagString: Untagged
@@ -897,6 +898,19 @@ MonoBehaviour:
   onDeath:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1277751716318706662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7028758421517448465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0e8e28693ec03e41a45ac8f7477741d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MouseLock
+  locked: 1
 --- !u!1 &9173192091305552847
 GameObject:
   m_ObjectHideFlags: 0

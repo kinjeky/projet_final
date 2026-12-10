@@ -542,6 +542,7 @@ GameObject:
   - component: {fileID: 9127497788436493506}
   - component: {fileID: 763018580433097161}
   - component: {fileID: 1595682971396008599}
+  - component: {fileID: 3966958777459312989}
   m_Layer: 5
   m_Name: CanvasPause
   m_TagString: Untagged
@@ -722,6 +723,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3966958777459312989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5765904045481381436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0e8e28693ec03e41a45ac8f7477741d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MouseLock
+  locked: 0
 --- !u!1 &6247945005860197414
 GameObject:
   m_ObjectHideFlags: 0
